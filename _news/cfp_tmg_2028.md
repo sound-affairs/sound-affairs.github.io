@@ -40,7 +40,7 @@ What does it mean to study this record at scale? We explicitly invite historical
 
 Selected speakers commit to publishing their papers as part of a special issue in [*TMG Journal for Media History*](https://tmgonline.nl/), vol. 31, no. 2, Autumn 2028. This special issue, guest edited by the workshop organizers, is connected to the Sound Affairs project at the University of Amsterdam, which includes an annual lecture series that explores new directions in the writing of sonic histories. The call is launched alongside [a public lecture](https://spui25.nl/programma/echo-travels-re-circulating-historical-voice-recordings-that-speak-of-colonial-history) by Anette Hoffmann on December 10, 2026, to take place at Spui25, and entitled "Echo Travels: Re-Circulating Historical Voice Recordings That Speak of Colonial History".
 
-Authors of selected abstracts will be invited to a two-day writing workshop in Amsterdam in June/July 2027 to discuss full drafts before submission to *TMG*. Papers will be precirculated. Authors of selected abstracts will participate in the workshop.
+Authors of selected abstracts will be invited to a two-day writing workshop in Amsterdam on 3 and 4 June 2027 to discuss full drafts before submission to *TMG*. Papers will be precirculated. Authors of selected abstracts will participate in the workshop.
 
 An invitation to submit a full article, and participation in the workshop, does not guarantee publication. All articles are subject to double-blind peer review in line with *TMG*'s editorial policy.
 
